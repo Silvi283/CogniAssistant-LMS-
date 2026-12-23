@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "katex/dist/katex.min.css";
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.chapter-heading {
+  @apply font-bold text-slate-900 mt-7 mb-3 tracking-tight;
+}
+
+h2.chapter-heading {
+  @apply text-2xl border-b border-slate-200/80 pb-2.5 flex items-center gap-2;
+}
+h3.chapter-heading { @apply text-xl text-slate-800; }
+h4.chapter-heading { @apply text-lg text-slate-800; }
+
+.chapter-content {
+  @apply text-[15px] leading-7 text-slate-700;
+}
+
+.chapter-content p {
+  @apply leading-7 text-slate-700 mb-3.5;
+}
+
+.chapter-content strong,
+.chapter-content b {
+  @apply font-semibold text-slate-900;
+}
+
+.chapter-content ul {
+  @apply list-disc pl-6 mb-4 space-y-1.5 text-slate-700;
+}
+
+.chapter-content ol {
+  @apply list-decimal pl-6 mb-4 space-y-1.5 text-slate-700;
+}
+
+.chapter-content blockquote {
+  @apply border-l-4 border-cyan-500 bg-cyan-50/50 pl-4 pr-3 py-2.5 my-4 rounded-r-lg text-slate-700 italic;
+}
+
+.chapter-content code {
+  @apply bg-slate-100 text-cyan-800 px-1.5 py-0.5 rounded text-[13px] font-mono;
+}
+
+.chapter-content pre {
+  @apply bg-slate-900 text-slate-100 p-4 rounded-xl overflow-x-auto my-4 text-sm;
+}
+
+.chapter-content pre code {
+  @apply bg-transparent text-inherit p-0;
+}
+
+.chapter-content img {
+  @apply max-w-full h-auto rounded-xl my-5 mx-auto block shadow-md border border-slate-200/80;
+}
+
+.chapter-table-wrapper {
+  @apply w-full overflow-x-auto my-5 rounded-xl border border-slate-200 shadow-sm;
+}
+
+.chapter-table {
+  @apply w-full border-collapse text-sm;
+}
+
+.chapter-table th {
+  @apply bg-slate-100/90 text-slate-800 font-semibold text-left border-b border-slate-200 px-3.5 py-2.5;
+}
+
+.chapter-table td {
+  @apply border-b border-r last:border-r-0 border-slate-200/80 px-3.5 py-2.5 align-top;
+}
+
+.chapter-table tr:nth-child(even) td {
+  @apply bg-slate-50/60;
+}
+
+.chapter-table tr:last-child td {
+  @apply border-b-0;
+}
+
+.revision-table table {
+  @apply w-full border-collapse text-sm rounded-xl overflow-hidden;
+}
+
+.revision-table th {
+  @apply bg-gradient-to-r from-cyan-50 to-emerald-50 text-slate-800 font-semibold text-left px-4 py-3 border border-slate-200;
+}
+
+.revision-table td {
+  @apply px-4 py-2.5 border border-slate-200/80 text-slate-700 align-top;
+}
+
+.revision-table tr:nth-child(even) td {
+  @apply bg-slate-50/70;
+}
+
+.revision-table tr:hover td {
+  @apply bg-cyan-50/40 transition-colors;
+}
+
+.card {
+  @apply bg-white rounded-xl border border-slate-200/90 shadow-sm;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-700 hover:to-blue-700 text-white font-medium px-4 py-2 rounded-lg shadow-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply bg-white hover:bg-slate-50 text-slate-700 font-medium px-4 py-2 rounded-lg border border-slate-300 transition-colors disabled:opacity-50;
+}
+
+.input {
+  @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+.mindmap-canvas {
+  background-color: #fafcfe;
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 20px 20px;
+}
